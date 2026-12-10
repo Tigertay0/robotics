@@ -24,8 +24,8 @@ BASE_Y0 = -54.0                     # rear edge; front edge = BASE_Y0 + BASE_L =
 PIVOT = (16.0, 0.0)                 # servo shaft = moving finger's pivot
 POM_D = 1.6 * 25.4                  # 40.6 mm; MEASURE
 SQUEEZE = 2.0                       # the closed claw is this much narrower than the pom
-LIFTARM_W, LIFTARM_T = 7.8, 7.8     # LEGO beam section
-HORN_D, HORN_T = 24.0, 3.5          # kit Round Servo Horn; MEASURE
+LIFTARM_W = 7.8                     # LEGO beam section
+HORN_D = 24.0                       # kit Round Servo Horn; MEASURE
 SHAFT_HOLE_D = 10.0                 # servo spline boss
 RECESS = 2.6                        # recess under the horn: room for the 2 M3 nuts under it
 FINGER_W, FINGER_H = 9.0, 22.0      # fixed finger: thickness (X) and height (Z)
