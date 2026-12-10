@@ -187,9 +187,9 @@ def build():
     A.wait_until(118.0, label="A: done")
 
     drop_pos = {}
-    for (zone, td) in drops:
-        x, y, _ = pose(A.keys, td)
-        drop_pos[zone] = (td, x + LANE_REAR, y)
+    for (zone, drop_t) in drops:
+        x, y, _ = pose(A.keys, drop_t)
+        drop_pos[zone] = (drop_t, x + LANE_REAR, y)
     # the lane is first in, first out: the red duck (swallowed first) leaves first. Inside the lane a duck
     # keeps its place on the floor until the rear stack stops it, then rides with the robot.
     order = ["red", "green", "lavender", "blue", "yellow"]
